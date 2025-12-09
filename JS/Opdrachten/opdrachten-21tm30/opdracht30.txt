@@ -1,0 +1,54 @@
+OPDRACHT 30: Takenlijst met Prioriteit en Filter
+
+Maak een takenlijst waar je taken kan toevoegen met een naam EN een prioriteit (Laag, Normaal, of Hoog).
+
+WAT MOET ER GEBEUREN:
+
+1. Er zijn twee input velden:
+   - Één voor de taaknaam
+   - Één dropdown (select) voor de prioriteit met opties: "Laag", "Normaal", "Hoog"
+
+2. Er is een "Toevoegen" knop
+
+3. Als je op de knop klikt:
+   - Check of BEIDE velden zijn ingevuld
+   - Als niet: toon een waarschuwing "Vul alle velden in!"
+   - Als wel: voeg de taak toe aan de lijst
+
+4. Elk taak moet getoond worden in een card met:
+   - De naam van de taak
+   - De prioriteit tussen haakjes: bijvoorbeeld "Boodschappen doen (Hoog)"
+   - Een "Verwijder" knop
+
+5. NIEUW: Maak drie filter knoppen BOVEN de lijst:
+   - "Alles" (toont alle taken)
+   - "Alleen Hoog" (toont alleen taken met prioriteit "Hoog")
+   - "Alleen Laag" (toont alleen taken met prioriteit "Laag")
+
+6. Als je op een filter knop klikt, moet de lijst gefilterd worden
+   - Dit betekent: je loopt door ALLE taken, maar je toont alleen de taken die matchen met het filter
+   - Bij "Alles" toon je gewoon alles
+   - Bij "Alleen Hoog" toon je alleen taken waar prioriteit === "Hoog"
+   - Bij "Alleen Laag" toon je alleen taken waar prioriteit === "Laag"
+
+LET OP:
+- De prioriteit is een STRING: "Laag", "Normaal", of "Hoog"
+- Je moet BINNEN de loop checken of de taak getoond moet worden (met een if-statement)
+- Als het filter "Alles" is, toon je alles
+- Als het filter "Alleen Hoog" is, toon je alleen taken met prioriteit "Hoog"
+
+VOORBEELD:
+Je voegt toe: "Boodschappen doen", prioriteit "Hoog"
+Je voegt toe: "Huiswerk maken", prioriteit "Laag"
+Je voegt toe: "Afwassen", prioriteit "Normaal"
+
+Als je op "Alles" klikt, zie je:
+[Card] Boodschappen doen (Hoog) [Verwijder]
+[Card] Huiswerk maken (Laag) [Verwijder]
+[Card] Afwassen (Normaal) [Verwijder]
+
+Als je op "Alleen Hoog" klikt, zie je:
+[Card] Boodschappen doen (Hoog) [Verwijder]
+
+Als je op "Alleen Laag" klikt, zie je:
+[Card] Huiswerk maken (Laag) [Verwijder]

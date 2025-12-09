@@ -1,0 +1,26 @@
+# Opdracht 11: DOM Manipulatie Basis
+
+Maak een script dat werkt met HTML elementen. Zorg dat je HTML file een div heeft met id="output".
+
+1. Maak een functie `toonBericht` die een string accepteert en deze toevoegt als een nieuw `<p>` element aan de div met id="output"
+2. Maak een functie `maakLijst` die een array van strings accepteert en een `<ul>` maakt met `<li>` items voor elk element in de array. Voeg deze toe aan de output div
+3. Maak een functie `wisAlles` die alle inhoud van de output div verwijdert
+4. Maak een functie `maakKnop` die een label accepteert, een button maakt met die tekst, en deze toevoegt aan de output div
+
+Test alle functies in je script.
+
+Bijvoorbeeld:
+- `toonBericht("Hallo wereld")` → voegt `<p>Hallo wereld</p>` toe aan #output
+- `maakLijst(["Appel", "Peer", "Banaan"])` → voegt een ul>li lijst toe
+- `wisAlles()` → maakt #output leeg
+- `maakKnop("Klik hier")` → voegt een button toe
+
+Tips:
+- Gebruik `document.getElementById()` of `document.querySelector()`
+- Gebruik `document.createElement()` om nieuwe elementen te maken
+- Gebruik `.appendChild()` om elementen toe te voegen
+- Gebruik `.innerHTML = ""` of `.textContent = ""` om te legen
+
+Werk in: `/scripts/opdracht11/opdracht11.js`
+
+Let op: Vergeet niet je script te linken in je HTML file!

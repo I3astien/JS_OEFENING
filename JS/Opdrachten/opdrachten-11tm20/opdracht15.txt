@@ -1,0 +1,28 @@
+# Opdracht 15: DOM Manipulatie - Divs en Classes
+
+Maak functies die divs maken met classes. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakKleurBox` die een kleur (string) accepteert en een `<div>` maakt met:
+   - De tekst: "Dit is een [kleur] box"
+   - Een class "color-box"
+   - Een inline style die de achtergrondkleur zet: `div.style.backgroundColor = kleur`
+   - Voeg toe aan #output
+
+2. Maak een functie `maakInfoBoxen` die een array van objecten accepteert (elk object heeft een `titel` en `tekst` property) en voor elk object een div maakt met:
+   - Een `<h3>` met de titel
+   - Een `<p>` met de tekst
+   - Voeg de h3 en p toe aan de div, en de div aan #output
+
+Roep beide functies aan met verschillende waardes.
+
+Bijvoorbeeld:
+- `maakKleurBox("lightblue")` → maakt een blauwe div
+- `maakInfoBoxen([{titel: "Info", tekst: "Tekst hier"}])` → maakt een div met h3 en p
+
+Tips:
+- Gebruik `createElement('div')` voor een div
+- Gebruik `div.classList.add('class-name')` om een class toe te voegen
+- Gebruik `div.style.backgroundColor = kleur` voor inline styles
+- Voeg meerdere elementen toe aan één div met meerdere `.appendChild()` calls
+
+Werk in: `/scripts/opdracht15/opdracht15.js`

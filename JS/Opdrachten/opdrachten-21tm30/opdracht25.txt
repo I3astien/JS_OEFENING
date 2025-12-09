@@ -1,0 +1,80 @@
+# Opdracht 25: Todo List met Prioriteit en Datum
+
+In this assignment, you'll extend the todo list with priority colors and dates. Each todo will have a priority level and creation date.
+
+Zorg dat je HTML een input field met id="todo-input", een select dropdown met id="priority-select", een button met id="add-todo-btn", en een div met id="output" heeft.
+
+1. Maak een lege array `todos` bovenaan je code.
+2. Maak een variabele `todoIdCounter` met waarde `0` bovenaan je code.
+
+3. Maak een functie `voegTodoToe` die:
+   - De waarde uit het input field haalt
+   - De geselecteerde prioriteit uit de dropdown haalt: `document.getElementById("priority-select").value`
+   - Checkt of de input niet leeg is met `.trim()`
+   - Een **object** maakt met deze structuur:
+     ```javascript
+     {
+       id: todoIdCounter,
+       tekst: inputValue,
+       prioriteit: selectedPrioriteit.toLowerCase(), // Zet om naar lowercase: "laag", "normaal", of "hoog"
+       datum: new Date().toLocaleDateString('nl-NL')
+     }
+     ```
+   - Dit object toevoegt aan de `todos` array
+   - De `todoIdCounter` verhoogt met 1
+   - Het input field leegmaakt
+   - De functie `toonAlleTodos()` aanroept
+
+4. Voeg een event listener toe aan de button die `voegTodoToe` aanroept.
+
+5. Maak een functie `toonAlleTodos()` die:
+   - Eerst #output leegmaakt
+   - Door de `todos` array loopt
+   - Voor elke todo een card maakt met:
+     - Een `<div>` container met class "todo-card"
+     - **LET OP:** Voeg een extra class toe op basis van prioriteit:
+       - Als `todos[i].prioriteit` gelijk is aan "laag": voeg class "priority-laag" toe
+       - Als "normaal": voeg class "priority-normaal" toe
+       - Als "hoog": voeg class "priority-hoog" toe
+       - Gebruik hiervoor: `card.classList.add("todo-card", "priority-" + todos[i].prioriteit)`
+     - Een `<p>` met de tekst, datum én prioriteit. Gebruik een **template literal** voor string concatenation:
+       ```javascript
+       tekstP.textContent = `${todos[i].tekst} (${todos[i].prioriteit}) - ${todos[i].datum}`;
+       ```
+     - Een "Bewerk" button (bewerkt alleen de tekst, niet de prioriteit/datum)
+     - Een "Verwijder" button
+     - Voeg de card toe aan #output
+
+6. Roep `toonAlleTodos()` aan het einde van je code.
+
+**Nieuw concept: Template Literals voor String Concatenation**
+- Oude manier: `"Hallo " + naam + "!"`
+- Nieuwe manier: `` `Hallo ${naam}!` ``
+- Template literals gebruik je ALLEEN als je variabelen in een string wilt stoppen
+- Als er geen variabelen zijn, gewoon `"normale string"` gebruiken
+
+**Nieuw concept: Datum**
+- `new Date()` maakt een nieuw datum object van nu
+- `.toLocaleDateString('nl-NL')` zet het om naar Nederlandse datum (dd-mm-yyyy)
+
+**Nieuw concept: Multiple Properties in Object**
+- Een object kan meerdere eigenschappen hebben
+- Voorbeeld: `{ id: 1, tekst: "Boodschappen", prioriteit: "hoog", datum: "25-11-2025" }`
+- Je leest ze met: `object.id`, `object.tekst`, `object.prioriteit`, enz.
+
+**Let op je template literals!**
+- Gebruik `` ` `` (backticks) in plaats van `"` of `'`
+- Gebruik `${}` om variabelen erin te stoppen
+- Alleen gebruiken als je variabelen combineert met tekst!
+
+**CSS Kleuren (wordt voor je toegevoegd):**
+- `.priority-low` = groene rand
+- `.priority-medium` = oranje rand
+- `.priority-high` = rode rand
+
+Tips:
+- Test met verschillende prioriteiten
+- Check of de kleuren goed werken
+- Kijk of de datum er goed uitziet
+
+Werk in: `/scripts/opdrachten-21tm30/opdracht25/opdracht25.js`

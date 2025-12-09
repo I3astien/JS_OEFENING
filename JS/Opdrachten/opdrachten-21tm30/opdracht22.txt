@@ -1,0 +1,39 @@
+# Opdracht 22: Todo List met Array Storage
+
+Maak een todo list applicatie die todos opslaat in een array. Zorg dat je HTML een input field met id="todo-input", een button met id="add-todo-btn", en een div met id="output" heeft.
+
+1. Maak een lege array `todos` bovenaan je code.
+
+2. Maak een functie `voegTodoToe` die:
+   - De waarde uit het input field haalt met `document.getElementById('todo-input').value`
+   - Checkt of de input niet leeg is met `if (inputWaarde.trim() !== '')`
+   - De tekst toevoegt aan de `todos` array met `.push()`
+   - Het input field leegmaakt: `inputElement.value = ''`
+   - De functie `toonAlleTodos()` aanroept
+
+3. Voeg een event listener toe aan de button die `voegTodoToe` aanroept.
+
+4. Maak een functie `toonAlleTodos()` die:
+   - Eerst #output leegmaakt met `innerHTML = ''`
+   - Door de `todos` array loopt met een `for` loop
+   - Voor elke todo een card maakt met:
+     - Een `<div>` container met class "todo-card"
+     - Een `<p>` met de tekst uit de array: `todos[i]`
+     - Een "Verwijder" button die wanneer geklikt:
+       - De todo verwijdert uit de array op index i met `.splice(i, 1)`
+       - `toonAlleTodos()` opnieuw aanroept om de lijst te vernieuwen
+     - Voeg de card toe aan #output
+
+5. Roep `toonAlleTodos()` 1x aan het einde van je code om te starten met een lege lijst.
+
+**Belangrijk:**
+- Elke keer dat je de array wijzigt (toevoegen/verwijderen), moet je `toonAlleTodos()` aanroepen
+- `toonAlleTodos()` maakt de hele lijst opnieuw vanaf de array
+- Array method: `.push(item)` voegt toe, `.splice(index, 1)` verwijdert op een index
+
+Tips:
+- Je hebt in de event listener toegang tot `i` via closure
+- Test door meerdere todos toe te voegen en te verwijderen
+- Check of je niet per ongeluk altijd dezelfde todo verwijdert
+
+Werk in: `/scripts/opdrachten-21tm30/opdracht22/opdracht22.js`

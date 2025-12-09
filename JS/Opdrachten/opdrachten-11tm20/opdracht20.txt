@@ -1,0 +1,48 @@
+# Opdracht 20: Function Parameters vs Arrays
+
+Deze opdracht focust op het verschil tussen functies die losse parameters accepteren vs functies die arrays accepteren.
+
+Maak een div met id="output" in je HTML.
+
+## Deel 1: Functie met losse parameters
+
+Maak een functie `maakUserCard` die **drie losse parameters** accepteert: `naam`, `email`, en `rol`.
+
+De functie moet een card maken met:
+- Een `<div>` als card container met class "user-card"
+- Een `<h3>` met de naam
+- Een `<p>` met de email
+- Een `<p>` met de rol
+- Voeg de card toe aan #output
+
+Test deze functie door hem **3 keer aan te roepen** met verschillende waardes:
+```javascript
+maakUserCard("Anna de Vries", "anna@example.com", "Developer");
+maakUserCard("Jan Bakker", "jan@example.com", "Designer");
+maakUserCard("Lisa Smit", "lisa@example.com", "Manager");
+```
+
+## Deel 2: Functie die een array accepteert
+
+Maak een functie `toonAllUsers` die **een array van user objecten** accepteert.
+
+De functie moet:
+- Door de array loopen met een for loop
+- Voor elke user in de array `maakUserCard` aanroepen met de juiste waardes
+- De user objecten hebben properties: `naam`, `email`, `rol`
+
+Test deze functie:
+```javascript
+toonAllUsers([
+  { naam: "Piet Jansen", email: "piet@example.com", rol: "Developer" },
+  { naam: "Sara de Jong", email: "sara@example.com", rol: "Designer" },
+  { naam: "Tom van Dijk", email: "tom@example.com", rol: "Manager" }
+]);
+```
+
+**Belangrijk:**
+- `maakUserCard` maakt **1 card** per aanroep (geen loop!)
+- `toonAllUsers` heeft wel een loop en roept `maakUserCard` meerdere keren aan
+- Dit is het verschil tussen een functie die losse waardes accepteert vs een functie die een array accepteert
+
+Werk in: `/scripts/opdracht20/opdracht20.js`

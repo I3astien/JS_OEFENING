@@ -1,0 +1,25 @@
+# Opdracht 16: DOM Manipulatie - Tabellen
+
+Maak functies die tabellen maken. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakTabelRij` die een array van strings accepteert en een `<tr>` (table row) maakt met voor elke string een `<td>` (table data). Return de `<tr>` (voeg nog niet toe aan output)
+
+2. Maak een functie `maakTabel` die een array van arrays accepteert (bijvoorbeeld `[["Naam", "Leeftijd"], ["Jan", "25"], ["Piet", "30"]]`) en een volledige `<table>` maakt:
+   - Maak een `<table>` element
+   - Loop door de array van arrays
+   - Voor elke sub-array, roep `maakTabelRij` aan en voeg de `<tr>` toe aan de table
+   - Voeg de table toe aan #output
+
+Roep `maakTabel` aan met verschillende waardes.
+
+Bijvoorbeeld:
+- `maakTabel([["Naam", "Leeftijd"], ["Jan", "25"]])` → maakt een table met 2 rijen
+
+Tips:
+- `createElement('table')` voor een table
+- `createElement('tr')` voor een row
+- `createElement('td')` voor een cell
+- Return de tr uit `maakTabelRij` zodat je het kunt gebruiken in `maakTabel`
+- Gebruik nested loops: outer loop voor rijen, inner loop voor cellen
+
+Werk in: `/scripts/opdracht16/opdracht16.js`

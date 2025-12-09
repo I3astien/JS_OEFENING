@@ -1,0 +1,33 @@
+# Opdracht 21: Input Fields en Event Listeners
+
+In deze opdracht ga je input fields gebruiken en reageren op gebruikersinvoer.
+
+De HTML heeft al een input field met id="todo-input" en een button met id="add-todo-btn".
+
+## Deel 1: Reageer op button click
+
+Selecteer de button met id="add-todo-btn" en voeg een event listener toe die:
+- De waarde uit het input veld haalt met `document.getElementById('todo-input').value`
+- Een functie `maakTodoItem` aanroept met deze waarde
+- Het input veld leegmaakt na het toevoegen: `inputElement.value = ''`
+
+## Deel 2: Maak todo items
+
+Maak een functie `maakTodoItem` die een tekst accepteert en een card maakt met:
+- Een `<div>` als card container met class "todo-card"
+- Een `<p>` met de tekst
+- Een `<button>` met tekst "Verwijder"
+- Als je op de button klikt, wordt de card verwijderd
+- Voeg de card toe aan #output
+
+**Belangrijk:**
+- Gebruik `element.value` om input waarde te lezen
+- Gebruik `element.value = ''` om input leeg te maken
+- Check of de input niet leeg is voordat je een todo maakt
+
+Tips:
+- `inputElement.value` geeft de huidige tekst in een input veld
+- Je kunt controleren of iets leeg is met: `if (text.trim() !== '')`
+- `trim()` verwijdert spaties aan begin en einde
+
+Werk in: `/scripts/opdracht21/opdracht21.js`

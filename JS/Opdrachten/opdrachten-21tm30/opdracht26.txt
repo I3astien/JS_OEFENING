@@ -1,0 +1,103 @@
+# Opdracht 26: Todo List met Filter Functie
+
+In this assignment, you'll add filter buttons to the todo list. Users will be able to filter todos by priority level.
+
+Zorg dat je HTML heeft:
+- Input field met id="todo-input"
+- Select dropdown met id="priority-select" (voor prioriteit bij toevoegen)
+- Button met id="add-todo-btn"
+- **NIEUW:** 4 filter buttons met deze id's:
+  - id="filter-alle" (laat alle todos zien)
+  - id="filter-laag" (laat alleen lage prioriteit zien)
+  - id="filter-normaal" (laat alleen normale prioriteit zien)
+  - id="filter-hoog" (laat alleen hoge prioriteit zien)
+- Div met id="output"
+
+1. Maak een lege array `todos` bovenaan je code.
+2. Maak een variabele `todoIdCounter` met waarde `0`.
+3. **NIEUW:** Maak een variabele `huidigFilter` met waarde `"alle"` (dit is de default filter).
+
+4. Maak dezelfde `voegTodoToe` functie als vorige keer die:
+   - Input haalt, prioriteit haalt, checkt of niet leeg
+   - Object maakt met: id, tekst, prioriteit (met `.toLowerCase()`!), datum
+   - Toevoegt aan array, counter verhoogt, input leegmaakt
+   - `toonAlleTodos()` aanroept
+
+5. Voeg event listeners toe aan:
+   - De add button: roept `voegTodoToe` aan
+   - De 4 filter buttons: elk roept een filter functie aan
+
+6. Maak 4 filter functies:
+   ```javascript
+   function filterAlle() {
+     huidigFilter = "alle";
+     toonAlleTodos();
+   }
+
+   function filterLaag() {
+     huidigFilter = "laag";
+     toonAlleTodos();
+   }
+
+   function filterNormaal() {
+     huidigFilter = "normaal";
+     toonAlleTodos();
+   }
+
+   function filterHoog() {
+     huidigFilter = "hoog";
+     toonAlleTodos();
+   }
+   ```
+
+7. Maak een functie `toonAlleTodos()` die:
+   - Eerst #output leegmaakt
+   - Door de `todos` array loopt met een `for` loop
+   - **LET OP:** Voor je de card maakt, check eerst of deze todo getoond moet worden:
+     ```javascript
+     // Check of we deze todo moeten tonen op basis van filter
+     if (huidigFilter !== "alle" && todos[i].prioriteit !== huidigFilter) {
+       continue; // Sla deze todo over en ga naar de volgende
+     }
+     ```
+   - Als de check gepasseerd is, maak dan de card precies zoals vorige keer:
+     - Div met classes "todo-card" én "priority-{prioriteit}"
+     - Paragraph met template literal voor tekst, prioriteit en datum
+     - Bewerk button
+     - Verwijder button
+
+8. Roep `toonAlleTodos()` aan het einde.
+
+**Nieuw concept: continue statement**
+- `continue` in een loop skipt de rest van de huidige iteratie en gaat naar de volgende
+- Voorbeeld:
+  ```javascript
+  for (let i = 0; i < 5; i++) {
+    if (i === 2) continue; // Skip 2
+    console.log(i); // Print: 0, 1, 3, 4
+  }
+  ```
+- Handig voor filtering: als iets niet aan de voorwaarde voldoet, skip het!
+
+**Nieuw concept: State variabele**
+- `huidigFilter` is een "state" variabele
+- Hij onthoudt welke filter actief is
+- Elke keer als je op een filter button klikt, verander je de state
+- Dan herlaad je de todos op basis van de nieuwe state
+
+**Let op case sensitivity!**
+- Je HTML buttons hebben id's met lowercase: "filter-laag", "filter-normaal"
+- Je `.toLowerCase()` moet zorgen dat alles lowercase is
+- Anders werkt je filter niet!
+
+**Belangrijk:**
+- Als `huidigFilter` "alle" is, toon alle todos
+- Anders: check of `todos[i].prioriteit` gelijk is aan `huidigFilter`
+- De `!==` check samen met `continue` zorgt ervoor dat niet-matchende todos worden geskipt
+
+Tips:
+- Test alle 4 filters
+- Voeg todos toe met verschillende prioriteiten
+- Check of de filter goed werkt
+
+Werk in: `/scripts/opdrachten-21tm30/opdracht26/opdracht26.js`

@@ -1,0 +1,57 @@
+# Opdracht 28: Fruit Winkel met Voorraad Teller
+
+Zorg dat je HTML heeft:
+- Input field met id="fruit-input" (voor fruit naam)
+- Input field met id="aantal-input" (type="number", voor hoeveel stuks)
+- Button met id="add-btn"
+- Paragraph met id="totaal-voorraad" (toont totaal aantal stuks fruit)
+- Div met id="output"
+
+**Wat je moet maken:**
+
+1. Maak bovenaan:
+   - Een array `fruitLijst` (leeg)
+   - Een variabele `fruitId` die start op 0
+
+2. Maak een functie `voegFruitToe()` die:
+   - De fruit naam uit #fruit-input haalt (gebruik `.value`!)
+   - Het aantal uit #aantal-input haalt (gebruik `.value`!)
+   - Checkt of BEIDE velden ingevuld zijn (gebruik `||` operator!)
+   - Als één van beide leeg is: toon een alert "Vul beide velden in!" en stop met `return`
+   - Maak een object: `{ id: fruitId, naam: fruitNaam, aantal: Number(aantalValue) }`
+   - Voeg dit object toe aan `fruitLijst`
+   - Verhoog `fruitId` met 1
+   - Maak beide input velden leeg (gebruik `.value = ""`)
+   - Roep `toonFruit()` aan
+
+3. Maak een functie `toonFruit()` die:
+   - #output leegmaakt
+   - Een variabele `totaal` maakt die start op 0
+   - Door de `fruitLijst` array loopt
+   - Voor elk fruit item:
+     - Tel het aantal op bij `totaal`: `totaal += fruitLijst[i].aantal`
+     - Maak een card (div met class "product-card")
+     - Maak een paragraph met: `"Appel: 5 stuks"` (gebruik template literal!)
+     - Maak een verwijder button die:
+       - Het fruit uit de array haalt met `.splice(i, 1)`
+       - `toonFruit()` opnieuw aanroept
+     - Voeg alles toe aan output
+   - Na de loop: update #totaal-voorraad met: `"Totale voorraad: X stuks"` (gebruik `.textContent`!)
+
+4. Voeg event listener toe aan #add-btn die `voegFruitToe` aanroept
+
+5. Roep `toonFruit()` 1x aan het einde
+
+**Dingen om op te letten:**
+- Gebruik `.value` om waarde uit input field te halen
+- Gebruik `Number()` om het aantal om te zetten naar een getal
+- Gebruik `||` om te checken of één van beide velden leeg is
+- Gebruik `+=` om getallen bij elkaar op te tellen
+- Gebruik `.textContent` om tekst te tonen in een paragraph
+
+**Tips:**
+- Test met verschillende fruit en aantallen
+- Check of de totaal teller goed werkt
+- Kijk of verwijderen werkt en de teller update
+
+Werk in: `/scripts/opdrachten-21tm30/opdracht28/opdracht28.js`

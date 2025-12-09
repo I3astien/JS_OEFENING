@@ -1,0 +1,168 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background-color: #1a1a1a;
+  padding: 20px;
+  color: #e0e0e0;
+}
+
+main {
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+section {
+  background: #2d2d2d;
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 15px;
+}
+
+#output {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+input[type="text"],
+input[type="number"] {
+  padding: 10px;
+  border: 2px solid #444;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  width: 100%;
+}
+
+input[type="text"]:focus,
+input[type="number"]:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+input[type="text"]::placeholder,
+input[type="number"]::placeholder {
+  color: #888;
+}
+
+select {
+  padding: 10px;
+  border: 2px solid #444;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: #1a1a1a;
+  color: #e0e0e0;
+  cursor: pointer;
+}
+
+select:focus {
+  outline: none;
+  border-color: #4caf50;
+}
+
+button {
+  padding: 10px 20px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: bold;
+}
+
+button:hover {
+  background-color: #45a049;
+}
+
+.todo-card,
+.user-card,
+.product-card,
+.notitie-card,
+.collapsible-card {
+  padding: 15px;
+  background-color: #383838;
+  border: 1px solid #444;
+  border-radius: 4px;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.todo-card button,
+.user-card button,
+.notitie-card button,
+.collapsible-card button {
+  background-color: #f44336;
+  align-self: flex-start;
+}
+
+.todo-card button:hover,
+.user-card button:hover,
+.notitie-card button:hover {
+  background-color: #da190b;
+}
+
+.collapsible-card button {
+  background-color: #2196f3;
+}
+
+.collapsible-card button:hover {
+  background-color: #0b7dda;
+}
+
+h3 {
+  margin-bottom: 5px;
+  color: #f0f0f0;
+}
+
+p {
+  color: #b0b0b0;
+  line-height: 1.5;
+}
+
+.completed {
+  text-decoration: line-through;
+  opacity: 0.6;
+}
+
+.priority-laag {
+  border-left: 4px solid #4caf50;
+}
+
+.priority-normaal {
+  border-left: 4px solid #ff9800;
+}
+
+.priority-hoog {
+  border-left: 4px solid #f44336;
+}
+
+.filter-buttons {
+  display: flex;
+  gap: 10px;
+  margin: 12px 0 0;
+}
+
+.filter-buttons button {
+  flex: 1;
+  background-color: #555;
+  padding: 8px 12px;
+  font-size: 13px;
+}
+
+.filter-buttons button:hover {
+  background-color: #666;
+}

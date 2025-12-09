@@ -1,0 +1,31 @@
+# Opdracht 17: DOM Manipulatie - Cards met Buttons
+
+Maak functies die kaarten (cards) maken met buttons. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakProductCard` die een product object accepteert (met properties: `naam`, `prijs`, `beschrijving`) en een card maakt:
+   - Een div met class "product-card"
+   - Een `<h3>` met de productnaam
+   - Een `<p>` met de prijs (bijvoorbeeld "€50")
+   - Een `<p>` met de beschrijving
+   - Een `<button>` met tekst "Koop nu"
+   - Voeg de card toe aan #output
+
+2. Maak een functie `toonProducten` die een array van product-objecten accepteert en voor elk product `maakProductCard` aanroept
+
+Roep `toonProducten` aan met minstens 3 producten.
+
+Bijvoorbeeld:
+```javascript
+toonProducten([
+  { naam: "Laptop", prijs: 999, beschrijving: "Snelle laptop" },
+  { naam: "Muis", prijs: 25, beschrijving: "Draadloze muis" }
+]);
+```
+
+Tips:
+- Gebruik `createElement('div')` voor de card
+- Gebruik `classList.add('product-card')` voor de class
+- Hergebruik `maakProductCard` in `toonProducten`
+- Template literals voor prijsweergave: `€${prijs}`
+
+Werk in: `/scripts/opdracht17/opdracht17.js`

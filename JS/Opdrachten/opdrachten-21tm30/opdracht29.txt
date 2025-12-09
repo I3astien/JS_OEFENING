@@ -1,0 +1,42 @@
+OPDRACHT 29: Boodschappenlijst met Prijs en Totaal
+
+Maak een boodschappenlijst waar je producten kan toevoegen met een naam EN een prijs.
+
+WAT MOET ER GEBEUREN:
+
+1. Er zijn twee input velden: één voor de productnaam en één voor de prijs
+2. Er is een "Toevoegen" knop
+3. Als je op de knop klikt:
+   - Check of BEIDE velden zijn ingevuld
+   - Check of de prijs een getal is dat GROTER dan 0 is
+   - Als niet: toon een waarschuwing "Vul alle velden correct in!"
+   - Als wel: voeg het product toe aan de lijst
+
+4. Elk product moet getoond worden in een card met:
+   - De naam van het product
+   - De prijs van het product (met €-teken)
+   - Een "Verwijder" knop
+
+5. BELANGRIJK: Onder ALLE cards moet je ÉÉN keer het totaalbedrag tonen
+   - Tel alle prijzen bij elkaar op
+   - Toon: "Totaal: €[bedrag]"
+   - Dit moet BUITEN de loop gebeuren!
+
+6. Als je een product verwijdert, moet het totaal ook opnieuw berekend worden
+
+LET OP:
+- De prijs is een NUMBER, geen string!
+- Het totaal moet je berekenen door ALLE prijzen op te tellen in een loop
+- Het totaal mag je maar ÉÉN keer tonen, NIET in elke card!
+- Denk goed na: wat moet IN de loop en wat moet BUITEN de loop?
+
+VOORBEELD:
+Je voegt toe: "Brood", prijs 2.50
+Je voegt toe: "Melk", prijs 1.20
+Je voegt toe: "Kaas", prijs 4.30
+
+Dan zie je:
+[Card] Brood - €2.50 [Verwijder]
+[Card] Melk - €1.20 [Verwijder]
+[Card] Kaas - €4.30 [Verwijder]
+Totaal: €8.00

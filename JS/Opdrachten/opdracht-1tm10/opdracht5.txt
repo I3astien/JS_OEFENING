@@ -1,0 +1,16 @@
+# Opdracht 5: Objects en Properties
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `maakPersoon` die een naam en leeftijd accepteert en een object teruggeeft met properties `naam`, `leeftijd`, en `isVolwassen` (boolean)
+2. Maak een functie `verhoogLeeftijd` die een persoon-object accepteert en een nieuw object teruggeeft waar de leeftijd met 1 is verhoogd (en `isVolwassen` correct aangepast)
+3. Maak een functie `printPersoon` die een persoon-object accepteert en een string teruggeeft in het formaat: "Naam: [naam], Leeftijd: [leeftijd], Volwassen: [ja/nee]"
+
+Test alle functies met minstens 2 verschillende waardes.
+
+Bijvoorbeeld:
+- `maakPersoon("Jan", 17)` → `{ naam: "Jan", leeftijd: 17, isVolwassen: false }`
+- `verhoogLeeftijd({ naam: "Jan", leeftijd: 17, isVolwassen: false })` → `{ naam: "Jan", leeftijd: 18, isVolwassen: true }`
+- `printPersoon({ naam: "Jan", leeftijd: 20, isVolwassen: true })` → "Naam: Jan, Leeftijd: 20, Volwassen: ja"
+
+Werk in: `/scripts/opdracht5/opdracht5.js`

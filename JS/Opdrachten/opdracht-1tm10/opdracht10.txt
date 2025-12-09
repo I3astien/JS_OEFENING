@@ -1,0 +1,18 @@
+# Opdracht 10: Higher Order Functions
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `filterByProperty` die een array van objects, een property naam, en een waarde accepteert. Return een nieuwe array met alleen de objects waar die property die waarde heeft
+2. Maak een functie `sorteerOpLeeftijd` die een array van persoon-objects accepteert en een nieuwe array teruggeeft gesorteerd op leeftijd (laag naar hoog)
+3. Maak een functie `mapNamen` die een array van persoon-objects accepteert en een array van alleen de namen teruggeeft
+4. Maak een functie `vindOudste` die een array van persoon-objects accepteert en het object van de oudste persoon teruggeeft
+
+Test alle functies met minstens 2 verschillende arrays.
+
+Bijvoorbeeld:
+- `filterByProperty([{naam: "Jan", rol: "admin"}, {naam: "Piet", rol: "user"}], "rol", "admin")` → `[{naam: "Jan", rol: "admin"}]`
+- `sorteerOpLeeftijd([{naam: "Jan", leeftijd: 30}, {naam: "Piet", leeftijd: 20}])` → `[{naam: "Piet", leeftijd: 20}, {naam: "Jan", leeftijd: 30}]`
+- `mapNamen([{naam: "Jan"}, {naam: "Piet"}])` → `["Jan", "Piet"]`
+- `vindOudste([{naam: "Jan", leeftijd: 30}, {naam: "Piet", leeftijd: 50}])` → `{naam: "Piet", leeftijd: 50}`
+
+Werk in: `/scripts/opdracht10/opdracht10.js`

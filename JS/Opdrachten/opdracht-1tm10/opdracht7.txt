@@ -1,0 +1,16 @@
+# Opdracht 7: Arrays van Objects
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `maakKlasLijst` die een array van namen accepteert en een array van student-objects teruggeeft. Elk student-object heeft properties: `naam`, `cijfer` (random getal tussen 1-10), `geslaagd` (true als cijfer >= 5.5)
+2. Maak een functie `telGeslaagden` die een array van student-objects accepteert en het aantal geslaagde studenten teruggeeft
+3. Maak een functie `filterGeslaagden` die een array van student-objects accepteert en een nieuwe array teruggeeft met alleen de geslaagde studenten
+
+Test alle functies met minstens 2 verschillende arrays.
+
+Bijvoorbeeld:
+- `maakKlasLijst(["Jan", "Piet"])` → `[{ naam: "Jan", cijfer: 7, geslaagd: true }, { naam: "Piet", cijfer: 4, geslaagd: false }]`
+- `telGeslaagden([...])` → 5
+- `filterGeslaagden([...])` → array met alleen geslaagde studenten
+
+Werk in: `/scripts/opdracht7/opdracht7.js`

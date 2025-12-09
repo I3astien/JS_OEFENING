@@ -1,0 +1,19 @@
+# Opdracht 8: String Manipulatie
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `telWoorden` die een string accepteert en het aantal woorden teruggeeft (woorden zijn gescheiden door spaties)
+2. Maak een functie `draaiOm` die een string accepteert en de omgekeerde string teruggeeft (bijvoorbeeld "hallo" wordt "ollah")
+3. Maak een functie `isPalindroom` die een string accepteert en `true` teruggeeft als het een palindroom is (hetzelfde vooruit en achteruit, negeer hoofdletters en spaties)
+4. Maak een functie `maakInitialen` die een volledige naam accepteert en de initialen teruggeeft (bijvoorbeeld "Jan Pieter Klaas" wordt "JPK")
+
+Test alle functies met minstens 2 verschillende waardes.
+
+Bijvoorbeeld:
+- `telWoorden("hallo wereld")` → 2
+- `draaiOm("JavaScript")` → "tpircSavaJ"
+- `isPalindroom("racecar")` → true
+- `isPalindroom("Noor gaf ik cigara en eenaragic ki fa grooN")` → true
+- `maakInitialen("Jan Pieter Klaas")` → "JPK"
+
+Werk in: `/scripts/opdracht8/opdracht8.js`

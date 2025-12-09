@@ -1,0 +1,16 @@
+# Opdracht 4: Arrays Filteren en Transformeren
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `verdubbel` die een array van getallen accepteert en een nieuwe array teruggeeft waar alle getallen verdubbeld zijn
+2. Maak een functie `filterOneven` die een array van getallen accepteert en een nieuwe array teruggeeft met alleen de oneven getallen
+3. Maak een functie `berekenPrijzenMetBTW` die een array van prijzen accepteert en een nieuwe array teruggeeft met alle prijzen + 21% BTW
+
+Test alle functies met minstens 2 verschillende arrays per functie.
+
+Bijvoorbeeld:
+- `verdubbel([1, 2, 3])` → [2, 4, 6]
+- `filterOneven([1, 2, 3, 4, 5])` → [1, 3, 5]
+- `berekenPrijzenMetBTW([100, 50])` → [121, 60.5]
+
+Werk in: `/scripts/opdracht4/opdracht4.js`

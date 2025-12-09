@@ -1,0 +1,16 @@
+# Opdracht 2: Functies met Return Values
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `vermenigvuldig` die twee getallen als parameters accepteert en het product teruggeeft
+2. Maak een functie `isEven` die een getal accepteert en `true` teruggeeft als het even is, anders `false`
+3. Maak een functie `berekenBTW` die een bedrag accepteert en het BTW-bedrag (21%) teruggeeft
+4. Test alle functies met minstens 3 verschillende waardes per functie en print de resultaten
+
+Bijvoorbeeld:
+- `vermenigvuldig(5, 3)` → 15
+- `isEven(4)` → true
+- `isEven(7)` → false
+- `berekenBTW(100)` → 21
+
+Werk in: `/scripts/opdracht2/opdracht2.js`

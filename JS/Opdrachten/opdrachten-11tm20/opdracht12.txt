@@ -1,0 +1,23 @@
+# Opdracht 12: Event Listeners Basis
+
+Maak een interactieve pagina met event listeners. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakBerichtKnop` die een button maakt met tekst "Toon bericht". Als je erop klikt, voeg een `<p>` toe met tekst "Je hebt geklikt!". Voeg de button toe aan #output
+2. Maak een functie `maakTellerKnop` die een button maakt met tekst "Klik mij (0)". Elke keer dat je klikt, gaat de teller omhoog en wordt de button tekst aangepast
+
+Roep beide functies aan om de pagina te vullen.
+
+Voorbeeld event listener:
+```javascript
+button.addEventListener('click', () => {
+  // Code die uitgevoerd wordt bij klik
+});
+```
+
+Tips:
+- Maak button met `createElement('button')`
+- Gebruik `.textContent` om button tekst te wijzigen
+- Gebruik een variabele (bijv `let teller = 0`) om bij te houden hoe vaak er geklikt is
+- Voeg button toe aan output met `.appendChild()`
+
+Werk in: `/scripts/opdracht12/opdracht12.js`

@@ -1,0 +1,14 @@
+# Opdracht 1: Functies en Parameters
+
+Maak een script dat het volgende doet:
+
+1. Maak een functie `berekenLeeftijd` die een geboortejaar accepteert en de leeftijd teruggeeft
+2. Maak een functie `isVolwassen` die een leeftijd accepteert en `true` of `false` teruggeeft (volwassen = 18+)
+3. Test beide functies met verschillende waardes en print de resultaten naar de console
+
+Bijvoorbeeld:
+- `berekenLeeftijd(2006)` → 19
+- `isVolwassen(17)` → false
+- `isVolwassen(20)` → true
+
+Werk in: `/scripts/opdracht1/opdracht1.js`

@@ -1,0 +1,22 @@
+# Opdracht 14: DOM Manipulatie - Paragrafen en Headings
+
+Maak functies die verschillende HTML elementen maken. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `toonTitel` die een string accepteert en een `<h2>` maakt met die tekst. Voeg toe aan #output
+
+2. Maak een functie `toonParagrafen` die een array van strings accepteert en voor elke string een `<p>` maakt. Voeg alle paragrafen toe aan #output
+
+Roep beide functies aan met verschillende waardes om te testen.
+
+Bijvoorbeeld:
+- `toonTitel("Welkom")` → maakt `<h2>Welkom</h2>`
+- `toonParagrafen(["Eerste tekst", "Tweede tekst"])` → maakt 2 `<p>` elementen
+
+Tips:
+- Gebruik `createElement('h2')` voor een heading
+- Gebruik `createElement('p')` voor een paragraaf
+- Loop door de array en maak voor elke string een `<p>`
+- Gebruik `.textContent` om de tekst te zetten
+- Gebruik `.appendChild()` om elementen toe te voegen
+
+Werk in: `/scripts/opdracht14/opdracht14.js`

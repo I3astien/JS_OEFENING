@@ -1,0 +1,24 @@
+# Opdracht 9: Regex Validatie en Extractie
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `isGeldigEmail` die een string accepteert en `true` teruggeeft als het een geldig email-formaat heeft (bevat @ en een punt na de @)
+2. Maak een functie `haalGetallenUit` die een string accepteert en een array teruggeeft met alle getallen die in de string voorkomen
+3. Maak een functie `vervangNummers` die een string accepteert en alle cijfers (0-9) vervangt door een asterisk (*)
+4. Maak een functie `telVocalen` die een string accepteert en het aantal klinkers (a, e, i, o, u) telt (hoofdletterongevoelig)
+
+Test alle functies met minstens 2 verschillende waardes.
+
+Bijvoorbeeld:
+- `isGeldigEmail("test@example.com")` → true
+- `isGeldigEmail("testexample.com")` → false
+- `haalGetallenUit("Ik heb 3 appels en 12 peren")` → ["3", "12"]
+- `vervangNummers("Mijn nummer is 06-12345678")` → "Mijn nummer is **-********"
+- `telVocalen("Hello World")` → 3
+
+Tips:
+- Gebruik `.match()` om regex matches te vinden
+- Gebruik `.replace()` met regex om te vervangen
+- Regex patronen: `/\d/g` voor cijfers, `/[aeiou]/gi` voor vocalen
+
+Werk in: `/scripts/opdracht9/opdracht9.js`

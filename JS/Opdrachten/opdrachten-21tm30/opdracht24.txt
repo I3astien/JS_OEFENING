@@ -1,0 +1,61 @@
+# Opdracht 24: Todo List met Object Array
+
+Nu ga je je todo list uitbreiden! In plaats van alleen tekst op te slaan, ga je voor elke todo een **object** gebruiken met een ID en tekst. Zo kun je later makkelijker specifieke todos vinden.
+
+Zorg dat je HTML een input field met id="todo-input", een button met id="add-todo-btn", en een div met id="output" heeft.
+
+1. Maak een lege array `todos` bovenaan je code.
+2. Maak een variabele `todoIdCounter` met waarde `0` bovenaan je code.
+
+3. Maak een functie `voegTodoToe` die:
+   - De waarde uit het input field haalt
+   - Checkt of de input niet leeg is met `.trim()`
+   - Een **object** maakt met de structuur: `{ id: todoIdCounter, tekst: inputValue }`
+   - Dit object toevoegt aan de `todos` array met `.push()`
+   - De `todoIdCounter` verhoogt met 1: `todoIdCounter++`
+   - Het input field leegmaakt
+   - De functie `toonAlleTodos()` aanroept
+
+4. Voeg een event listener toe aan de button die `voegTodoToe` aanroept.
+
+5. Maak een functie `toonAlleTodos()` die:
+   - Eerst #output leegmaakt met `innerHTML = ''`
+   - Door de `todos` array loopt met een `for` loop
+   - Voor elke todo een card maakt met:
+     - Een `<div>` container met class "todo-card"
+     - Een `<p>` met de tekst: `todos[i].tekst` (LET OP: niet `todos[i]` maar `todos[i].tekst`)
+     - Een "Bewerk" button die wanneer geklikt:
+       - Een `prompt()` laat zien met de huidige tekst als default waarde
+       - De nieuwe tekst opslaat: `todos[i].tekst = nieuweTekst`
+       - Checkt of de gebruiker niet op "Cancel" heeft gedrukt EN of het niet leeg is
+       - `toonAlleTodos()` opnieuw aanroept
+     - Een "Verwijder" button die wanneer geklikt:
+       - De todo verwijdert uit de array met `.splice(i, 1)`
+       - `toonAlleTodos()` opnieuw aanroept
+     - Voeg de card toe aan #output
+
+6. Roep `toonAlleTodos()` 1x aan het einde van je code.
+
+**Nieuw concept: Objects**
+- Een object is een collectie van eigenschappen (properties)
+- Je maakt een object met `{ key: value }` syntax
+- Voorbeeld: `const persoon = { naam: "Bas", leeftijd: 25 }`
+- Je leest een property met `.` syntax: `persoon.naam` geeft "Bas"
+- Je kunt een property aanpassen: `persoon.naam = "Jan"`
+
+**Belangrijk:**
+- Elke todo is nu een object met `id` en `tekst` properties
+- De ID is uniek en wordt nooit hergebruikt
+- Als je een todo verwijdert, gaat de counter gewoon door (geen reset!)
+- Je leest de tekst met `todos[i].tekst`, niet meer met `todos[i]`
+
+**Let op je naming!**
+- Gebruik consistente namen: `p`, `bewerkButton`, `verwijderButton`
+- Of: `todoText`, `editButton`, `deleteButton`
+- Kies één patroon en blijf daarbij!
+
+Tips:
+- Test door meerdere todos toe te voegen, te bewerken, en te verwijderen
+- Check in de console wat er in je `todos` array zit: `console.log(todos)`
+
+Werk in: `/scripts/opdrachten-21tm30/opdracht24/opdracht24.js`

@@ -1,0 +1,34 @@
+# Opdracht 19: Event Listeners met Multiple Cards
+
+Maak functies die meerdere interactieve cards maken. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakNotitieCard` die een titel en tekst accepteert en een card maakt met:
+   - Een `<div>` als card container met class "notitie-card"
+   - Een `<h3>` met de titel
+   - Een `<p>` met de tekst
+   - Een button met tekst "Verwijder notitie"
+   - Als je op de button klikt, wordt **alleen de card** verwijderd (niet het hele #output element!)
+   - Voeg de card toe aan #output
+
+2. Maak een functie `maakCollapsibleCard` die een titel en inhoud accepteert en een card maakt met:
+   - Een `<div>` als card container met class "collapsible-card"
+   - Een `<h3>` met de titel
+   - Een `<p>` met de inhoud
+   - Een button met tekst "Inklappen/Uitklappen"
+   - Als je op de button klikt, wordt de `<p>` verborgen of getoond
+   - De button tekst verandert naar "Uitklappen" wanneer ingeklapt en "Inklappen" wanneer uitgeklapt
+   - Voeg de card toe aan #output
+
+3. Test beide functies met minstens 3 verschillende cards per functie.
+
+**Belangrijk:**
+- Elke card moet een eigen container div hebben
+- Als je een card verwijdert, moet alleen die card verdwijnen
+- De button verwijdert/verbergt elementen **binnen** de card, niet het hele #output element
+
+Tips:
+- Maak eerst een card div, voeg alle elementen (h3, p, button) toe aan de card, en voeg dan de card toe aan #output
+- In de event listener: gebruik `card.remove()` om de hele card te verwijderen
+- Voor toggle: gebruik een variabele om bij te houden of de inhoud zichtbaar is
+
+Werk in: `/scripts/opdracht19/opdracht19.js`

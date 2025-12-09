@@ -1,0 +1,16 @@
+# Opdracht 3: Arrays en Loops
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `telTotaal` die een array van getallen accepteert en de som teruggeeft
+2. Maak een functie `vindMaximum` die een array van getallen accepteert en het hoogste getal teruggeeft
+3. Maak een functie `telEven` die een array van getallen accepteert en telt hoeveel even getallen er in zitten
+
+Test alle functies met minstens 2 verschillende arrays per functie.
+
+Bijvoorbeeld:
+- `telTotaal([1, 2, 3, 4])` → 10
+- `vindMaximum([5, 2, 9, 1])` → 9
+- `telEven([1, 2, 3, 4, 5, 6])` → 3
+
+Werk in: `/scripts/opdracht3/opdracht3.js`

@@ -1,0 +1,21 @@
+# Opdracht 13: DOM Manipulatie - Lijsten Maken
+
+Maak functies die dynamisch lijsten maken. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakTakenLijst` die een array van taken accepteert (bijv. ["Boodschappen", "Studeren"]) en een `<ul>` maakt met voor elke taak een `<li>`. Voeg toe aan #output
+
+2. Maak een functie `maakNummerLijst` die een getal accepteert (bijv. 5) en een `<ol>` maakt met getallen van 1 tot dat getal. Bijvoorbeeld: bij 5 krijg je een lijst met 1, 2, 3, 4, 5
+
+Roep beide functies aan met verschillende waardes om te testen.
+
+Bijvoorbeeld:
+- `maakTakenLijst(["Boodschappen", "Studeren", "Sporten"])` → maakt ul>li lijst
+- `maakNummerLijst(5)` → maakt ol>li lijst met 1, 2, 3, 4, 5
+
+Tips:
+- Je hebt dit eerder gedaan in opdracht 11 met `maakLijst`
+- Gebruik `createElement('ul')` of `createElement('ol')`
+- Loop door de array/getallen en maak voor elk item een `<li>`
+- Gebruik `.appendChild()` om li's toe te voegen aan de ul/ol
+
+Werk in: `/scripts/opdracht13/opdracht13.js`

@@ -1,0 +1,16 @@
+# Opdracht 6: Objects Verwerken
+
+Maak een script met de volgende functies:
+
+1. Maak een functie `maakProduct` die een naam en prijs accepteert en een object teruggeeft met properties `naam`, `prijs`, en `prijsMetBTW` (prijs * 1.21)
+2. Maak een functie `geefKorting` die een product-object en een kortingspercentage (bijvoorbeeld 10 voor 10%) accepteert en een nieuw product-object teruggeeft met de kortingsprijs (pas korting toe op `prijs`, herbereken `prijsMetBTW`)
+3. Maak een functie `printProduct` die een product-object accepteert en een string teruggeeft: "Product: [naam], Prijs: €[prijs], Prijs met BTW: €[prijsMetBTW]"
+
+Test alle functies met minstens 2 verschillende waardes.
+
+Bijvoorbeeld:
+- `maakProduct("Laptop", 1000)` → `{ naam: "Laptop", prijs: 1000, prijsMetBTW: 1210 }`
+- `geefKorting({ naam: "Laptop", prijs: 1000, prijsMetBTW: 1210 }, 10)` → `{ naam: "Laptop", prijs: 900, prijsMetBTW: 1089 }`
+- `printProduct({ naam: "Laptop", prijs: 1000, prijsMetBTW: 1210 })` → "Product: Laptop, Prijs: €1000, Prijs met BTW: €1210"
+
+Werk in: `/scripts/opdracht6/opdracht6.js`

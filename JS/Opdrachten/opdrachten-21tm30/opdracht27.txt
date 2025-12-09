@@ -1,0 +1,116 @@
+# Opdracht 27: Gebruikers Lijst met Zoek Functie en OR Operator
+
+In this assignment, you'll create a user list with search functionality. You'll use the `||` operator to search across multiple fields.
+
+Zorg dat je HTML heeft:
+- Input field met id="naam-input" (voor naam)
+- Input field met id="leeftijd-input" (voor leeftijd, type="number")
+- Button met id="add-btn" (om gebruiker toe te voegen)
+- Input field met id="zoek-input" (voor zoeken)
+- Div met id="output"
+
+1. Maak een lege array `gebruikers` bovenaan je code.
+2. Maak een variabele `gebruikerId` met waarde `0`.
+
+3. Maak een functie `voegGebruikerToe` die:
+   - De naam uit #naam-input haalt
+   - De leeftijd uit #leeftijd-input haalt
+   - Checkt of BEIDE velden niet leeg zijn met `||`:
+     ```javascript
+     if (naam.trim() === "" || leeftijd === "") {
+       alert("Vul beide velden in!");
+       return;
+     }
+     ```
+   - Een object maakt: `{ id: gebruikerId, naam: naam, leeftijd: Number(leeftijd) }`
+   - Dit toevoegt aan de array
+   - gebruikerId verhoogt met 1
+   - Beide input fields leegmaakt
+   - `toonGebruikers()` aanroept
+
+4. Maak een functie `zoekGebruikers` die:
+   - De zoekterm uit #zoek-input haalt
+   - De zoekterm naar lowercase zet: `zoekterm = zoekterm.toLowerCase()`
+   - Door de `gebruikers` array loopt
+   - Voor elke gebruiker checkt of de zoekterm voorkomt in naam OF leeftijd:
+     ```javascript
+     const naamMatch = gebruikers[i].naam.toLowerCase().includes(zoekterm);
+     const leeftijdMatch = gebruikers[i].leeftijd.toString().includes(zoekterm);
+
+     // Als één van beide matched, toon de gebruiker
+     if (naamMatch || leeftijdMatch) {
+       // Maak card...
+     }
+     ```
+
+5. Voeg event listeners toe:
+   - #add-btn: roept `voegGebruikerToe` aan
+   - #zoek-input: voeg een "input" event listener toe die `zoekGebruikers` aanroept
+
+6. Maak een functie `toonGebruikers()` die:
+   - #output leegmaakt
+   - Door alle gebruikers loopt
+   - Voor elke gebruiker een card maakt met:
+     - Div met class "user-card"
+     - Paragraph met: `${gebruikers[i].naam} (${gebruikers[i].leeftijd} jaar)`
+     - Verwijder button die de gebruiker uit de array haalt en `toonGebruikers()` opnieuw aanroept
+
+7. Roep `toonGebruikers()` aan het einde.
+
+**Nieuw concept: || (OR operator)**
+De `||` operator betekent "OF". Hij is `true` als MINSTENS ÉÉN van de voorwaarden waar is.
+
+**Voorbeelden:**
+```javascript
+// Check of MINSTENS ÉÉN veld leeg is
+if (naam === "" || leeftijd === "") {
+  console.log("Vul alles in!"); // Wordt uitgevoerd als naam OF leeftijd leeg is
+}
+
+// Check of MINSTENS ÉÉN voorwaarde waar is
+if (leeftijd < 18 || leeftijd > 65) {
+  console.log("Korting!"); // Wordt uitgevoerd als leeftijd < 18 OF > 65
+}
+
+// Check of MINSTENS ÉÉN match gevonden is
+if (naamMatch || leeftijdMatch) {
+  console.log("Gevonden!"); // Wordt uitgevoerd als naam matched OF leeftijd matched
+}
+```
+
+**|| vs &&:**
+- `||` = OF → MINSTENS ÉÉN moet waar zijn
+  - `true || false` = `true`
+  - `false || true` = `true`
+  - `false || false` = `false`
+- `&&` = EN → ALLE moeten waar zijn
+  - `true && true` = `true`
+  - `true && false` = `false`
+  - `false && false` = `false`
+
+**Nieuw concept: .includes()**
+- `.includes(zoekterm)` checkt of een string een andere string bevat
+- Voorbeelden:
+  ```javascript
+  "Bas".includes("as") // true
+  "Bas".includes("x") // false
+  "Hallo".toLowerCase().includes("all") // true
+  ```
+
+**Nieuw concept: .toString()**
+- Zet een getal om naar een string
+- Bijvoorbeeld: `25.toString()` wordt `"25"`
+- Handig om te zoeken in getallen: `leeftijd.toString().includes("2")`
+
+**Belangrijk:**
+- `||` = MINSTENS ÉÉN voorwaarde moet waar zijn
+- `&&` = ALLE voorwaarden moeten waar zijn
+- Gebruik `.toLowerCase()` bij zoeken zodat hoofdletters niet uitmaken
+- `Number(leeftijd)` zet de string van het input field om naar een getal
+
+Tips:
+- Test door meerdere gebruikers toe te voegen
+- Test de zoekfunctie met namen en leeftijden
+- Check of zoeken met hoofdletters/kleine letters werkt
+
+Werk in: `/scripts/opdrachten-21tm30/opdracht27/opdracht27.js`

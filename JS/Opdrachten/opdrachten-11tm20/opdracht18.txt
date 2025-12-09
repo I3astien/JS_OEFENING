@@ -1,0 +1,25 @@
+# Opdracht 18: Event Listeners met Buttons
+
+Maak functies die interactieve elementen maken. Zorg dat je HTML een div heeft met id="output".
+
+1. Maak een functie `maakVerwijderKnop` die een tekst accepteert en een card maakt met:
+   - Een `<p>` met de tekst
+   - Een button met tekst "Verwijder"
+   - Als je op de button klikt, wordt de hele card verwijderd uit de DOM
+   - Voeg de card toe aan #output
+
+2. Maak een functie `maakToggleKnop` die een tekst accepteert en een card maakt met:
+   - Een `<p>` met de tekst
+   - Een button met tekst "Toon/Verberg"
+   - Als je op de button klikt, wordt de paragraaf verborgen of getoond (toggle tussen zichtbaar en onzichtbaar)
+   - Voeg de card toe aan #output
+
+Test beide functies met minstens 2 verschillende teksten.
+
+Tips:
+- Gebruik `element.remove()` om een element uit de DOM te verwijderen
+- Gebruik `element.style.display = 'none'` om te verbergen
+- Gebruik `element.style.display = 'block'` om te tonen
+- In de event listener kun je naar andere elementen verwijzen die buiten de listener zijn gemaakt
+
+Werk in: `/scripts/opdracht18/opdracht18.js`
