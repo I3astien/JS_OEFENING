@@ -138,6 +138,7 @@ What needs reinforcement in future assignments:
 - Comments where needed (not excessive)
 - Best practices
 - Clean, readable structure
+- Don't use his code as a base. Show new things.
 
 ---
 
